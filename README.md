@@ -7,6 +7,20 @@ A JavaScript/TypeScript dApp demonstrating the `hash-lock` smart contract on CKB
 This project demonstrates a full-stack dApp using the CKB JavaScript VM (ckb-js-vm).
 It includes a `hash-lock` contract and a web frontend for interacting with it.
 
+## Screenshots
+
+The following screenshots illustrate the typical flow for the project:
+
+![Deploy to devnet](images/deploy-devnet.png)
+
+![Run the local dev setup](images/run-dev.png)
+
+![Deposit CKB](images/deposit-ckb.png)
+
+![Unlock and transfer successfully](images/transfer-successful.png)
+
+![Frontend balance view](images/frontend-balance.png)
+
 ## Project Structure
 
 ```
